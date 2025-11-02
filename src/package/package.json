@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "start": "node ./bin/www",
+    "test": "jest",
+    "migrate": "node ./bin/migrate.js"
+  }
+}
